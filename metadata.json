@@ -1,0 +1,8 @@
+
+{
+  "name": "Jam Dairy Farm Marketplace",
+  "description": "A professional marketplace for Jam Dairy Farm, featuring livestock listings with detailed specifications, admin management, and direct WhatsApp contact integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
